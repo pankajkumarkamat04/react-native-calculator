@@ -1,4 +1,4 @@
-package com.myapp
+package com.pankaj.calculator
 
 import com.facebook.react.ReactActivity
 import com.facebook.react.ReactActivityDelegate
